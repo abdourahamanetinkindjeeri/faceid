@@ -365,7 +365,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 ---
 
 <div align="center">
-  <strong>Développé avec ❤️ par l'équipe Face ID Attendance</strong>
+  <strong>Développé avec ❤️ par Abdourahamane DIALLO</strong>
 </div>
 
 <div align="center">
